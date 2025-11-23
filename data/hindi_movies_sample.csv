@@ -1,0 +1,6 @@
+# Hindi movies for tmdb_5000_movies.csv
+# Columns: budget,genres,homepage,id,keywords,original_language,original_title,overview,popularity,production_companies,production_countries,release_date,revenue,runtime,spoken_languages,status,tagline,title,vote_average,vote_count
+# Add these rows to your CSV and rerun your notebook for full integration.
+# Example row (replace with real data for each movie):
+0,"[{""id"": 28, ""name"": ""Action""}]",,1109086,"[]",hi,"वॉर 2","Years ago Agent Kabir went rogue, became India’s greatest villain ever...",97.1126,"[]","[{""iso_3166_1"": ""IN"", ""name"": ""India""}]",2025-08-13,0,150,"[{""iso_639_1"": ""hi"", ""name"": ""Hindi""}]",Released,,"War 2",5.351,37
+# ...repeat for all 50 movies...

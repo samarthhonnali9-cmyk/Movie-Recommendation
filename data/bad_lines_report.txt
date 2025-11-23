@@ -1,0 +1,26 @@
+checked lines up to: 4812
+bad lines: 8
+LINE 102 FIELDS 27
+0 || [{id": 28 ||  "name": "Action"} ||  {"id": 12 ||  "name": "Adventure"} ||  {"id": 53 ||  "name": "Thriller"}]" ||  || 1109086 || [] || hi || वॉर 2 || Years ago Agent Kabir went rogue, became India’s greatest villain ever. As he descends further into the deepest shadows... India sends its deadliest, most lethal agent after him, Agent Vikram. || 97.1126 || [] || [{iso_3166_1": "IN" ||  "name": "India"}]" || 2025-08-13 || 0 || 150 || [{iso_639_1": "hi" ||  "name": "Hindi"}]" || Released ||  || War 2 || 5.351 || 37
+---
+LINE 103 FIELDS 25
+0 || [{id": 35 ||  "name": "Comedy"} ||  {"id": 27 ||  "name": "Horror"}]" ||  || 1196364 || [] || hi || थामा || Two destined lovers battle supernatural forces, family ties, and nature itself to defend their forbidden romance in a mystical world where ancient powers and prophecies threaten to keep them apart. || 29.6611 || [] || [{iso_3166_1": "IN" ||  "name": "India"}]" || 2025-10-21 || 0 || 140 || [{iso_639_1": "hi" ||  "name": "Hindi"}]" || Released ||  || Thamma || 6.6 || 6
+---
+LINE 104 FIELDS 29
+0 || [{id": 28 ||  "name": "Action"} ||  {"id": 53 ||  "name": "Thriller"} ||  {"id": 18 ||  "name": "Drama"} ||  {"id": 80 ||  "name": "Crime"}]" ||  || 758923 || [] || hi || बाघी ४ || After waking up from a coma, a grieving man sets out to uncover the truth about his missing girlfriend. || 18.4977 || [] || [{iso_3166_1": "IN" ||  "name": "India"}]" || 2025-09-05 || 0 || 135 || [{iso_639_1": "hi" ||  "name": "Hindi"}]" || Released ||  || Baaghi 4 || 4.9 || 9
+---
+LINE 105 FIELDS 25
+0 || [{id": 35 ||  "name": "Comedy"} ||  {"id": 18 ||  "name": "Drama"}]" ||  || 1190511 || [] || hi || सितारे ज़मीन पर || A disgraced basketball coach is given the chance to coach a team of players who are intellectually disabled as part of community services. Gulshan has apprehensions at first and feels out of place but soon realizes they just might have what it takes to make it to the national championships. || 16.7703 || [] || [{iso_3166_1": "IN" ||  "name": "India"}]" || 2025-06-20 || 0 || 130 || [{iso_639_1": "hi" ||  "name": "Hindi"}]" || Released ||  || Sitaare Zameen Par || 7.222 || 27
+---
+LINE 106 FIELDS 23
+0 || [{id": 27 ||  "name": "Horror"}]" ||  || 1389158 || [] || hi || माँ || A mother and daughter encounter a demon in a village where girls have been disappearing. || 14.2189 || [] || [{iso_3166_1": "IN" ||  "name": "India"}]" || 2025-06-20 || 0 || 120 || [{iso_639_1": "hi" ||  "name": "Hindi"}]" || Released ||  || Maa || 6.7 || 46
+---
+LINE 107 FIELDS 27
+0 || [{id": 28 ||  "name": "Action"} ||  {"id": 53 ||  "name": "Thriller"} ||  {"id": 18 ||  "name": "Drama"}]" ||  || 585268 || [] || hi || War || Khalid, entrusted with the task of eliminating former soldier turned rogue Kabir, engages in an epic battle with his mentor who taught him everything. || 11.3446 || [] || [{iso_3166_1": "IN" ||  "name": "India"}]" || 2019-10-02 || 0 || 154 || [{iso_639_1": "hi" ||  "name": "Hindi"}]" || Released ||  || War || 6.761 || 349
+---
+LINE 108 FIELDS 27
+0 || [{id": 35 ||  "name": "Comedy"} ||  {"id": 18 ||  "name": "Drama"} ||  {"id": 10749 ||  "name": "Romance"}]" ||  || 19404 || [] || hi || दिलवाले दुल्हनिया ले जायेंगे || Raj is a rich, carefree, happy-go-lucky second generation NRI. Simran is the daughter of Chaudhary Baldev Singh, who in spite of being an NRI is very strict about adherence to Indian values. Simran has left for India to be married to her childhood fiancé. Raj leaves for India with a mission at his hands, to claim his lady love under the noses of her whole family. Thus begins a saga. || 11.1648 || [] || [{iso_3166_1": "IN" ||  "name": "India"}]" || 1995-10-20 || 0 || 189 || [{iso_639_1": "hi" ||  "name": "Hindi"}]" || Released ||  || Dilwale Dulhania Le Jayenge || 8.514 || 4513
+---
+LINE 109 FIELDS 1
+# ...remaining 43 rows omitted for brevity...
+---

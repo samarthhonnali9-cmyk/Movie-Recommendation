@@ -1,0 +1,33 @@
+# Streamlit secrets (contains API keys)
+.streamlit/secrets.toml
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Large data files
+*.pkl
+cosine_sim*.pkl
+movielist.pkl
+
+# Backup files
+*.backup.*
+*.bak
+*.safe.bak
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Logs
+*.log
